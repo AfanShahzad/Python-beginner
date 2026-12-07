@@ -14,7 +14,6 @@ This repository contains Python lecture examples and practice exercises, followe
 | `pythonLec6.py` | Functions and recursion |
 | `pythonLec7.py` | File input/output |
 | `pythonLec8.py`, `pythonLec9.py` | Object-oriented programming |
-| `practice.py` | General Python practice exercises and examples, including a student record system |
 
 ### File input/output modes
 
@@ -48,5 +47,5 @@ PyMongo is the Python driver for connecting to and working with MongoDB.
 - `2_Read.py`: reads books and demonstrates filtering by title, author, year range, and projection.
 - `3_Update.py`: demonstrates single and multiple document updates, adding an array value, and assigning sequential `record_id` values.
 - `4_Delete.py`: demonstrates deleting one matching book and deleting books by year.
-
+- `practice.py`: student record system
 > **Note:** Running `1_Create_db_collection.py` deletes the existing `store` database before inserting sample data. Use it only with a local practice database whose contents can be discarded.
